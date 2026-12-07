@@ -11,8 +11,8 @@ See [Engineering Benchmark](./ENGINEERING_BENCHMARK.md) for a review of public U
 | # | Project | Focus | Status |
 |---|---|---|---|
 | 01 | [Evidence-Based Knowledge Search](./projects/01-evidence-knowledge-search) | Semantic retrieval, embeddings, FastAPI, SQLite | Prototype; needs evaluation and hardening |
-| 02 | Bounded Research Agent Platform | Tool orchestration, citations, guardrails, tracing | Planned |
-| 03 | LLM Evaluation Workbench | Dataset-driven model and prompt regression testing | Planned |
+| 02 | [LLM Evaluation Workbench](./projects/02-llm-evaluation-workbench) | Dataset-driven model evaluation, metrics, latency, cost | Implemented; CI checks configured |
+| 03 | Bounded Research Agent Platform | Tool orchestration, citations, guardrails, tracing | Planned |
 | 04 | Local Model Serving & Performance Lab | Quantization, latency, throughput, memory measurement | Planned |
 
 ## Definition of done
